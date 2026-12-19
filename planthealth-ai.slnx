@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="api/api.csproj" />
+  <Project Path="web/web.csproj" Id="0bef169a-5464-4349-bfa2-bd41205fc54c" />
 </Solution>
